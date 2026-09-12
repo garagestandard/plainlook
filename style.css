@@ -1,0 +1,19 @@
+:root { --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --line: #e4e8ec; --accent: #0757ba; }
+@media (prefers-color-scheme: dark) { :root { --bg: #16181d; --fg: #e6e8eb; --muted: #9aa3ad; --line: #2b3038; --accent: #6cb6ff; } }
+html { background: var(--bg); }
+body { margin: 0 auto; max-width: 42rem; padding: 3rem 1.5rem 6rem; color: var(--fg); background: var(--bg);
+  font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 17px; line-height: 1.8; line-break: strict; hanging-punctuation: first allow-end; text-autospace: normal; }
+header { display: flex; align-items: center; gap: 1rem; margin-bottom: 2.5rem; }
+header img { width: 64px; height: 64px; border-radius: 14px; }
+header h1 { margin: 0; font-size: 1.6rem; }
+header p { margin: 0.1rem 0 0; color: var(--muted); }
+nav { display: flex; gap: 1.25rem; margin: 0 0 2.5rem; font-size: 0.95rem; }
+a { color: var(--accent); text-decoration: none; }
+h2 { font-size: 1.25rem; margin: 2.6rem 0 0.6rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin: 1.8rem 0 0.4rem; }
+p, li { margin: 0 0 0.9rem; }
+ul { padding-left: 1.4rem; }
+kbd { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.9em; padding: 0.1em 0.4em; border: 1px solid var(--line); border-radius: 4px; }
+hr.lang { border: 0; border-top: 1px solid var(--line); margin: 3.5rem 0; }
+footer { margin-top: 4rem; color: var(--muted); font-size: 0.9rem; }
